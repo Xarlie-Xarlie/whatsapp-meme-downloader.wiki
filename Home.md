@@ -5,23 +5,23 @@ Bem-vindo à documentação técnica do WhatsApp Meme Downloader, um bot do What
 ## 📋 Índice da Documentação
 
 ### 🏗️ Arquitetura e Visão Geral
-- [**Arquitetura do Sistema**](./architecture.md) - Visão geral da arquitetura, componentes e infraestrutura
+- [**Arquitetura do Sistema**](https://github.com/Xarlie-Xarlie/whatsapp-meme-downloader/wiki/Architecture) - Visão geral da arquitetura, componentes e infraestrutura
 
 ### 🔗 Integrações e Dependências
-- [**Integrações Externas**](./integrations.md) - APIs, serviços externos e dependências
+- [**Integrações Externas**](https://github.com/Xarlie-Xarlie/whatsapp-meme-downloader/wiki/External-Integrations) - APIs, serviços externos e dependências
 
 ### 💼 Lógica de Negócio
-- [**Lógica de Negócio Central**](./business-logic.md) - Processos principais, modelo de domínio e regras de negócio
+- [**Lógica de Negócio Central**](https://github.com/Xarlie-Xarlie/whatsapp-meme-downloader/wiki/Business-Logic) - Processos principais, modelo de domínio e regras de negócio
 
 ### ⚡ Funcionalidades
-- [**Lista de Funcionalidades**](./features.md) - Visão geral de todas as funcionalidades principais
+- [**Lista de Funcionalidades**](https://github.com/Xarlie-Xarlie/whatsapp-meme-downloader/wiki/Features) - Visão geral de todas as funcionalidades principais
 
 #### 📁 Documentação Detalhada por Funcionalidade
-- [**Bot do WhatsApp**](./features/whatsapp-bot.md) - Cliente WhatsApp e processamento de comandos
-- [**Sistema de Download**](./features/download-system.md) - Download de vídeos de redes sociais
-- [**Processamento de Vídeo**](./features/video-processing.md) - Segmentação e processamento de vídeos
-- [**Sistema de Filas**](./features/queue-system.md) - Processamento assíncrono com RabbitMQ
-- [**Gerenciamento de Workers**](./features/worker-management.md) - Workers em background para processamento
+- [**Bot do WhatsApp**](https://github.com/Xarlie-Xarlie/whatsapp-meme-downloader/wiki/Feature%E2%80%90Whatsapp%E2%80%90Bot) - Cliente WhatsApp e processamento de comandos
+- [**Sistema de Download**](https://github.com/Xarlie-Xarlie/whatsapp-meme-downloader/wiki/Feature%E2%80%90Download%E2%80%90System) - Download de vídeos de redes sociais
+- [**Processamento de Vídeo**](https://github.com/Xarlie-Xarlie/whatsapp-meme-downloader/wiki/Feature%E2%80%90Video%E2%80%90Processing) - Segmentação e processamento de vídeos
+- [**Sistema de Filas**](https://github.com/Xarlie-Xarlie/whatsapp-meme-downloader/wiki/Feature%E2%80%90Queue%E2%80%90System) - Processamento assíncrono com RabbitMQ
+- [**Gerenciamento de Workers**](https://github.com/Xarlie-Xarlie/whatsapp-meme-downloader/wiki/Feature%E2%80%90Worker%E2%80%90Managment) - Workers em background para processamento
 
 ## 🚀 Como Usar Esta Documentação
 
@@ -33,9 +33,9 @@ Esta documentação foi criada para desenvolvedores que desejam:
 
 ### 📖 Guia de Leitura Recomendado
 
-1. **Iniciantes**: Comece com [Arquitetura](./architecture.md) → [Funcionalidades](./features.md)
-2. **Desenvolvedores**: [Lógica de Negócio](./business-logic.md) → Funcionalidades específicas
-3. **DevOps/Infra**: [Integrações](./integrations.md) → [Arquitetura](./architecture.md)
+1. **Iniciantes**: Comece com [Arquitetura](https://github.com/Xarlie-Xarlie/whatsapp-meme-downloader/wiki/Architecture) → [Funcionalidades](https://github.com/Xarlie-Xarlie/whatsapp-meme-downloader/wiki/Features)
+2. **Desenvolvedores**: [Lógica de Negócio](https://github.com/Xarlie-Xarlie/whatsapp-meme-downloader/wiki/Business-Logic) → Funcionalidades específicas
+3. **DevOps/Infra**: [Integrações](https://github.com/Xarlie-Xarlie/whatsapp-meme-downloader/wiki/External-Integrations) → [Arquitetura](https://github.com/Xarlie-Xarlie/whatsapp-meme-downloader/wiki/Architecture)
 
 ## 🔧 Tecnologias Principais
 
